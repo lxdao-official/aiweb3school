@@ -15,6 +15,8 @@ const enKeywords =
   'AI x Web3 School, AI Web3, artificial intelligence, Web3, blockchain, smart contracts, AI agents, decentralized AI, DeFi, NFT, bootcamp, LXDAO, ETHPanda';
 
 const sharedHead: HeadConfig[] = [
+  ['script', {"src": "https://stats.betterdefault.ai/script.js", "data-website-id": "ca12f4fb-e845-4aff-919b-a73c86b51cf8", "data-domains": "aiweb3.school", "data-exclude-search": "true", "data-exclude-hash": "true", "defer": ""}],
+  ['script', {}, "(function(){if(location.hostname!=='aiweb3.school')return;var s=document.createElement('script');s.src='https://browser.sentry-cdn.com/11.22.0/bundle.min.js';s.integrity='sha384-Ev4c4Z5tQVxIRTe/1YwKhl0zGeALVtoqNHjeWYgyHsxheNtVi1WyJ/9Zj5qGnkNE';s.crossOrigin='anonymous';s.onload=function(){if(window.Sentry)Sentry.init({dsn:'https://5c307b81c79c460891ae2244ec283a50@errors.betterdefault.ai/30',environment:'production',sendDefaultPii:false,tracesSampleRate:0,maxBreadcrumbs:0,beforeSend:function(e){delete e.user;delete e.extra;e.request={url:location.origin+location.pathname};return e}})};document.head.appendChild(s)})();"],
   ['meta', { name: 'application-name', content: siteName }],
   ['meta', { name: 'apple-mobile-web-app-title', content: siteName }],
   ['meta', { name: 'mobile-web-app-capable', content: 'yes' }],
